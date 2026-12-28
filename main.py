@@ -155,4 +155,4 @@ async def main():
     await call.start()
     await idle()
 
-bot.run(main())
+asyncio.get_event_loop().run_until_complete(main())
